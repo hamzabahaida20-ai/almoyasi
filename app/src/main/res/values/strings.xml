@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">الميسر</string>
+    <string name="home_title">الميسر</string>
+    <string name="home_tagline">كل القوانين بين يديك</string>
+    <string name="app_tagline">تيسير الوصول إلى النصوص القانونية</string>
+    <string name="widget_hint">ابحث عن مادة أو عبارة قانونية…</string>
+    <string name="widget_words">كلمات وعبارات</string>
+    <string name="widget_number">رقم المادة</string>
+    <string name="widget_desc">ابحث في القوانين برقم المادة أو بعبارة دون فتح التطبيق</string>
+    <string name="sc_number_short">بحث برقم</string>
+    <string name="sc_number_long">بحث برقم المادة</string>
+    <string name="sc_words_short">بحث بعبارة</string>
+    <string name="sc_words_long">بحث بكلمات أو عبارة</string>
+    <string name="sc_continue_short">تابع القراءة</string>
+</resources>
